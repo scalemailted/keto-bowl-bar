@@ -64,3 +64,6 @@ Validation: `node test11.cjs` and `node test12.cjs` passed. The latter tests gen
 
 ## 12.1 calendar-first planning
 Monday–Sunday local dates, one dinner per day, 1–12 servings. Calendar is stored in `calendar121`; legacy menu is projected from the viewed week. Shopping and prep totals use that week. Copy preserves occupied destination dates. Completed dated meals are read-only. Inventory suggestions account for other outstanding meals in the viewed week, not future expiry or cross-week reservations. Existing undated plans can be migrated on opening Plan. Calendar snapshots are included in exports/imports. Existing per-recipe personalizations are used by the legacy quantity engine for two-person mode; other serving counts use standard scaling. Legacy advanced planning screens are not calendar editors. Shopping/prep checklists reset on calendar edits; inventory is not deducted by planning. Browser testing pending.
+
+## 12.1.1 calendar hotfix
+Versioned asset URLs prevent stale cached CSS; calendar uses readable dates and agenda cards at all widths. Calendar smoke test passed; browser screenshot attempt timed out.
