@@ -1,0 +1,2 @@
+PASS grouped directory, detail, preparation, partial removal, undo, freeze/thaw, direct addition, snapshot
+PASS home, protein transformation, undo, sauce transformation, demand, readiness, serving, snapshot
