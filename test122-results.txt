@@ -1,0 +1,2 @@
+PASS date calendar, repeated recipe quantities, copy and snapshot export
+PASS compact editor, shared results, selection, cancellation, explicit save

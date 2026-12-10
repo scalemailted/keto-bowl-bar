@@ -67,3 +67,6 @@ Monday–Sunday local dates, one dinner per day, 1–12 servings. Calendar is st
 
 ## 12.1.1 calendar hotfix
 Versioned asset URLs prevent stale cached CSS; calendar uses readable dates and agenda cards at all widths. Calendar smoke test passed; browser screenshot attempt timed out.
+
+## 12.2 Connected subsystems
+The calendar day editor opens the shared recipe explorer in selection mode. Search, filter, inspect, select, then explicitly save the date and servings. Cancel preserves the draft. Stock mode ranks missing ingredient lines after other outstanding meals in the selected week. The session is in memory; reloading mid-selection discards it. Existing storage keys and calendar hotfix are retained. Run `node test122.cjs` for simulated state tests; browser rendering is not verified.
