@@ -1,0 +1,315 @@
+PASS six reference checks
+[
+  {
+    name: 'Mexican taco',
+    unknown: [],
+    missing: [ 6 ],
+    carbs: 7.92866065
+  },
+  {
+    name: 'Asian sesame',
+    unknown: [],
+    missing: [],
+    carbs: 6.756700000000001
+  },
+  {
+    name: 'Greek Mediterranean',
+    unknown: [],
+    missing: [],
+    carbs: 7.0611006000000005
+  },
+  {
+    name: 'Breakfast for dinner',
+    unknown: [],
+    missing: [],
+    carbs: 5.127758149999998
+  },
+  {
+    name: 'Cajun blackened shrimp',
+    unknown: [],
+    missing: [ 6 ],
+    carbs: 7.85703825
+  },
+  {
+    name: 'Italian pesto',
+    unknown: [],
+    missing: [],
+    carbs: 7.8351102500000005
+  },
+  {
+    name: 'American cheeseburger',
+    unknown: [],
+    missing: [],
+    carbs: 6.756600025
+  },
+  {
+    name: 'Hawaiian-inspired poke',
+    unknown: [],
+    missing: [],
+    carbs: 7.140335833333332
+  },
+  {
+    name: 'Indian tandoori',
+    unknown: [],
+    missing: [ 6 ],
+    carbs: 6.873029999999998
+  },
+  {
+    name: 'BBQ smokehouse',
+    unknown: [],
+    missing: [ 6 ],
+    carbs: 7.631131249999999
+  },
+  {
+    name: 'Southwestern steak',
+    unknown: [],
+    missing: [ 6 ],
+    carbs: 7.833466874999998
+  },
+  {
+    name: 'Buffalo ranch',
+    unknown: [],
+    missing: [],
+    carbs: 4.361642050000001
+  },
+  { name: 'Steakhouse', unknown: [], missing: [], carbs: 2.16579 },
+  {
+    name: 'Middle Eastern shawarma',
+    unknown: [],
+    missing: [],
+    carbs: 7.411986250000001
+  },
+  {
+    name: 'Thai coconut curry',
+    unknown: [],
+    missing: [],
+    carbs: 7.912712
+  },
+  {
+    name: 'Lemon garlic seafood',
+    unknown: [],
+    missing: [],
+    carbs: 4.75400875
+  },
+  {
+    name: 'Korean sesame beef',
+    unknown: [],
+    missing: [],
+    carbs: 6.4937000000000005
+  },
+  {
+    name: 'French bistro chicken',
+    unknown: [],
+    missing: [],
+    carbs: 2.1657900000000003
+  },
+  {
+    name: 'Vietnamese-inspired shrimp',
+    unknown: [],
+    missing: [],
+    carbs: 5.43064575
+  },
+  {
+    name: 'Moroccan-inspired chicken',
+    unknown: [],
+    missing: [],
+    carbs: 7.3225425
+  }
+]
+Mapped 108 of 136
+PASS taco 6g 5.995072470238094
+PASS zero carb rejection
+PASS all 20 default bowls <8 g
+[
+  {
+    "id": "1",
+    "name": "Mexican taco",
+    "carbs": 7.92866065,
+    "protein": 47.63851406666666,
+    "cal": 713.3736099999999,
+    "missing": [
+      6
+    ],
+    "unknown": []
+  },
+  {
+    "id": "2",
+    "name": "Asian sesame",
+    "carbs": 6.756700000000001,
+    "protein": 47.953274500000006,
+    "cal": 349.3358750000001,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "3",
+    "name": "Greek Mediterranean",
+    "carbs": 7.0611006000000005,
+    "protein": 52.89681178333334,
+    "cal": 397.34096666666665,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "4",
+    "name": "Breakfast for dinner",
+    "carbs": 5.127758149999998,
+    "protein": 32.00948648333333,
+    "cal": 710.0546516666667,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "5",
+    "name": "Cajun blackened shrimp",
+    "carbs": 7.85703825,
+    "protein": 35.86596383333333,
+    "cal": 320.36456666666663,
+    "missing": [
+      6
+    ],
+    "unknown": []
+  },
+  {
+    "id": "6",
+    "name": "Italian pesto",
+    "carbs": 7.8351102500000005,
+    "protein": 37.307396025,
+    "cal": 738.8670925,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "7",
+    "name": "American cheeseburger",
+    "carbs": 6.756600025,
+    "protein": 45.4647049,
+    "cal": 606.95586,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "8",
+    "name": "Hawaiian-inspired poke",
+    "carbs": 7.140335833333332,
+    "protein": 37.56760499999999,
+    "cal": 678.9375583333333,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "9",
+    "name": "Indian tandoori",
+    "carbs": 6.873029999999998,
+    "protein": 50.38138991666667,
+    "cal": 302.50975,
+    "missing": [
+      6
+    ],
+    "unknown": []
+  },
+  {
+    "id": "10",
+    "name": "BBQ smokehouse",
+    "carbs": 7.631131249999999,
+    "protein": 37.139270166666655,
+    "cal": 589.8226500000001,
+    "missing": [
+      6
+    ],
+    "unknown": []
+  },
+  {
+    "id": "11",
+    "name": "Southwestern steak",
+    "carbs": 7.833466874999998,
+    "protein": 42.86112895833333,
+    "cal": 554.0427000000001,
+    "missing": [
+      6
+    ],
+    "unknown": []
+  },
+  {
+    "id": "12",
+    "name": "Buffalo ranch",
+    "carbs": 4.361642050000001,
+    "protein": 51.96322458333334,
+    "cal": 477.26640166666664,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "13",
+    "name": "Steakhouse",
+    "carbs": 2.16579,
+    "protein": 41.109105,
+    "cal": 433.2250750000001,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "14",
+    "name": "Middle Eastern shawarma",
+    "carbs": 7.411986250000001,
+    "protein": 48.73367574999999,
+    "cal": 366.67125,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "15",
+    "name": "Thai coconut curry",
+    "carbs": 7.912712,
+    "protein": 36.836149250000005,
+    "cal": 325.10839999999996,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "16",
+    "name": "Lemon garlic seafood",
+    "carbs": 4.75400875,
+    "protein": 35.86208458333333,
+    "cal": 618.0256416666666,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "17",
+    "name": "Korean sesame beef",
+    "carbs": 6.4937000000000005,
+    "protein": 40.24757675,
+    "cal": 465.18625000000003,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "18",
+    "name": "French bistro chicken",
+    "carbs": 2.1657900000000003,
+    "protein": 46.8073545,
+    "cal": 359.516375,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "19",
+    "name": "Vietnamese-inspired shrimp",
+    "carbs": 5.43064575,
+    "protein": 34.02739258333333,
+    "cal": 335.01231666666666,
+    "missing": [],
+    "unknown": []
+  },
+  {
+    "id": "20",
+    "name": "Moroccan-inspired chicken",
+    "carbs": 7.3225425,
+    "protein": 49.5358495,
+    "cal": 395.957375,
+    "missing": [],
+    "unknown": []
+  }
+]
+PASS revised components propagate to grocery list
