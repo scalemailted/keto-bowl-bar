@@ -1,0 +1,3 @@
+PASS four homepage destinations
+PASS planning, shopping, prep and cooking markup/state smoke tests
+PASS kitchen and settings navigation markup
